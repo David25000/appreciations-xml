@@ -1,0 +1,469 @@
+<xml>
+	<choix0>
+		<message0>
+		C'est un très bon bilan annuel. Les résultats ont  augmenté ce semestre.
+		# s'est toujours montré intéressé par les activités proposées. 
+		</message0>
+		<message0>
+		C'est  mieux ce semestre. # a toujours montré beaucoup d'intérêt en s'investissant de manière régulière dans les activités.
+		Très bon bilan annuel. Félicitations !
+		</message0>
+		<message0>
+		Son investissement et son implication dans les activités lui ont  permis de progresser ce semestre.
+		# obtient un très bon bilan annuel.
+		</message0>
+		<message0>
+		# a travaillé de façon régulière en s'investissant pleinement dans les activités. Très bon bilan annuel.
+		</message0>
+		<message0>
+		#, imperturbable, a adopté cette année un comportement exemplaire face au travail. Je le félicite!
+		</message0>
+	</choix0>
+	<choix1>
+		<message1>
+		C'est  en hausse ce semestre, # aura mené un travail sérieux et appliqué tout au long de l'année.
+		Très bien
+		</message1>
+		<message1>
+		En forte hausse ce semestre, # aura fourni un travail sérieux et régulier 
+		dans l'ensemble des activités proposées cette année.
+		</message1>
+		<message1>
+		Très bon bilan annuel. # n'a cessé de s'impliquer dans les activités avec sérieux et motivation.
+		</message1>
+		<message1>
+		Bon bilan annuel. Sérieux et efficace, # s'est toujours montré motivé et investi de façon régulière dans son travail.
+		</message1>
+	</choix1>
+	<choix2>
+	<message2>
+		Les résultats sont  très bons. # a travaillé de façon sérieuse et régulière.
+		</message2>
+		<message2>
+		C'est  très bien. # est toujours aussi pertinent et sérieux.
+		</message2>
+		<message2>
+		C'est toujours un très bon semestre. # s'est toujours investi avec sérieux et régularité dans les activités.
+		</message2>
+		<message2>
+		C'est encore un très bon semestre. # est un élève sérieux et dynamique.
+		</message2>
+	</choix2>
+	<choix3>
+		<message3>
+		C'est  mieux ce semestre. # a fait des efforts réguliers grâce a une attitude positive.
+		Bon bilan annuel.
+		</message3>
+		<message3>
+		C'est  en progrès . # n'aura pas fourni un travail toujours régulier cette année au vu de ses possibilités 
+		mais le bilan reste convenable.
+		</message3>
+		<message3>
+		 # a  progressé ce semestre. il s'est montré motivé tout au long de l'année avec toujours le souci de bien faire.
+		 Très bon bilan.
+		</message3>
+		<message3>
+		C'est  en progrès . # aura fourni un travail sérieux et régulier tout au long de cette année.
+		</message3>
+	</choix3>
+	<choix4>
+		<message4>
+		# aura passé une année avec une attitude propice au travail. Bilan annuel globalement satisfaisant. 
+		</message4>
+		<message4>
+		C'est sensiblement la même chose ce semestre. Après un petit  moment d'égarement, # s'est remis au travail.
+		bilan annuel satisfaisant.
+		</message4>
+		<message4>
+		C'est  un semestre satisfaisant.  # a travaillé de façon régulière avec toujours le souci de bien faire.
+		Bon bilan.
+		</message4>
+		<message4>
+		C'est  un semestre satisfaisant. # s'est investi régulièrement cette année dans les activités avec sérieux.
+		Bilan annuel globalement satisfaisant.
+		</message4>
+		<message4>
+		# a montré cette année qu'il était toujours de bonne volonté pour s'investir dans les activités. Bilan satisfaisant.
+		</message4>
+	</choix4>
+	<choix5>
+		<message5>
+		Sur l'année, les résultats sont plutôt encourageants même si # s'est un peu moins impliqué dans les activités ce semestre-ci.  
+		Bon bilan annuel.
+		</message5>
+		<message5>
+		Cela reste toujours satisfaisant. # obtient un bilan annuel très honorable. 
+		</message5>
+		<message5>
+		# obtient toujours une moyenne honorable. Il montre toujours de l'intérêt dans les activités.
+		</message5>
+		<message5>
+		# montre toujours de l'intérêt et du sérieux dans les activités. Bilan annuel satisfaisant.
+		</message5>
+		<message5>
+		Le sérieux de # et son implication dans les activités lui ont permis d'obtenir un bilan annuel très honorable.
+		</message5>
+	</choix5>
+	<choix6>
+		<message6>
+		C'est toujours un semestre satisfaisant. # s'est impliqué dans les activités avec sérieux et dynamisme tout au long de l'année.
+		Bon bilan.
+		</message6>
+		<message6>
+		# a toujours montré un intérêt certain à travailler les activités cette année.
+		Bon bilan.
+		</message6>
+		<message6>
+		Malgré une petite baisse, # obtient un bilan annuel satisfaisant entre autres grâce à son attitude positive et son sérieux.
+		</message6>
+		<message6>
+		C'est moins bien ce semestre notamment à une certaine passivité en cours. Mais cela reste un bilan annuel acceptable .
+		</message6>
+		<message6>
+		Les résultats ont légèrement baissé ce semestre. Mais cela  n'a pas d'incidence sur un bilan annuel satisfaisant.
+		# a toujours réalisé les activités avec sérieux et motivation.
+		</message6>
+	</choix6>
+	<choix7>
+		<message7>
+		C'est sensiblement mieux ce semestre. # a fait des efforts supplémentaires. Bilan annuel convenable.
+		</message7>
+		<message7>
+		# a progressé ce semestre. il s'est bien investi dans les activités tout au long de l'année. # obtient un bilan annuel satisfaisant.
+		</message7>
+		<message7>
+		# a progressé ce semestre. Toujours soucieux de bien faire, il s'est bien investi dans les activités tout au long de l'année. # obtient un bilan annuel satisfaisant.
+		</message7>
+		<message7>
+		# a progressé de manière significative. il a écouté les conseils du second semestre. 
+		Bilan annuel satisfaisant.
+		</message7>
+	</choix7>
+	<choix8>
+		<message8>
+		C'est sensiblement la même chose que le semestre précédent. Les résultats restent moyens sur l'année. 
+		# aurait été capable de mieux avec plus de régularité et de rigueur dans le travail.
+		</message8>
+		<message8>
+		C'est sensiblement la même chose que le semestre précédent. Les résultats restent moyens sur l'année. 
+		#, malgré quelques difficultés aura fourni un travail sérieux cette année.
+		</message8>
+		<message8>
+		Cela reste convenable mais # n'aura pas fait le maximum cette année. 
+		Avec plus d'investissement et de rigueur dans son travail # aurait progressé davantage.
+		</message8>
+		<message8>
+		C'est moyen. # obtient des résultats décevants au vu de ce qu'il est capable de faire. Avec plus d'investissement dans son travail et de participation dans les activités,
+		# aurait progressé.
+		</message8>
+		<message8>
+		La moyenne a peu évolué ce semestre. # a réalisé une année avec des résultats plutôt satisfaisants. Bilan annuel honorable.
+		</message8>
+		<message8>
+		Cela a peu évolué ce semestre. # a réalisé une année avec des résultats plutôt convenables. Bilan annuel satisfaisant.
+		</message8>
+	</choix8>
+	<choix9>
+		<message9>
+		Attention, la moyenne a chuté de manière significative. # n'a pas su se ressaisir en s'investissant davantage dans les activités.
+		Bilan annuel moyen.
+		</message9>
+		<message9>
+		C'est toujours acceptable, mais # aurait pu fournir des efforts supplémentaires pour cette dernière période.
+		Le bilan sur l'année reste satisfaisant cependant.
+		</message9>
+		<message9>
+		C'est en forte baisse ce semestre. # a baissé les bras devant les difficultés qu'il a rencontrées plutôt que d'y faire face. C'est dommage!
+		</message9>
+		<message9>
+		C'est  un bon semestre malgré une baisse significative des résultats. Bilan annuel globalement positif.
+		</message9>
+		<message9>
+		C'est toujours acceptable, mais # n'a pas fourni les efforts demandés pour cette dernière période. 
+		Le bilan sur l'année reste satisfaisant cependant.
+		</message9>
+		<message9>
+		Attention, la moyenne a chuté de manière significative. Avec plus d'investissement et de concentration en cours, # aurait pu espérer mieux cette année.
+		Le bilan annuel reste cependant satisfaisant.
+		</message9>
+		<message9>
+		Les résultats ont chuté ce semestre. # aura manqué d'investissement et de sérieux dans les activités cette année.
+		Bilan annuel moyen.
+		</message9>
+		<message9>
+		C'est toujours acceptable, mais # aurait pu fournir des efforts supplémentaires pour cette dernière période.
+		Le bilan sur l'année reste satisfaisant cependant.
+		</message9>
+	</choix9>
+	<choix10>
+		<message10>
+		# s'est contenté de faire les activités sans se surpasser. C'est en baisse. Bilan annuel moyen.
+		</message10>
+		<message10>
+		Peu de dynamisme et de sérieux dans les activités cette année n'ont pas permis à # d'obtenir un bilan annuel satisfaisant.
+		</message10>
+		<message10>
+		C'est toujours un semestre correct mais # se sera investi partiellement dans les activités proposées.
+		Bon bilan annuel .
+		</message10>
+		<message10>
+		C'est  un bon ensemble. #  s'est investi régulièrement et avec sérieux dans les activités proposées. 
+		Bon bilan annuel .
+		</message10>
+		<message10>
+		Malgré une petite baisse ce semestre, # obtient un bilan annuel satisfaisant grâce à son attitude 
+		sérieuse et le dynamique.
+		</message10>
+	</choix10>
+	<choix11>
+		<message11>
+		Malgré ses difficultés, # a réussi à augmenter ses résultats . 
+		Toujours dans le souci de bien faire, # a su progresser tout au long de l'année. Bilan positif.
+		</message11>
+		<message11>
+		C'est mieux . # a écouté les conseils du second semestre.
+		Il est resté motivé tout au long de l'année grâce à son attitude positive. Bilan convenable.
+		</message11>
+		<message11>
+		Malgré des résultats en hausses, # s'est globalement très peu investi cette année en se dérobant plutôt qu'en affrontant les difficultés.
+		Ce qui lui vaut un bilan faible.
+		</message11>
+		<message11>
+		C'est mieux ce semestre, mais les lacunes ajoutées au manque de motivation n'ont pas permis à # d'obtenir un bilan annuel très positif.
+		</message11>
+	</choix11>
+	<choix12>
+		<message12>
+		C'est sensiblement la même chose qu'au semestre précédent. Même si # a montré quelques efforts, il n'a globalement pas fait preuve de beaucoup de courage cette année,
+		faute de motivation. Ce qui lui vaut un bilan mitigé. 
+		</message12>
+		<message12>
+		# a manqué de confiance en lui cette année. Avec des lacunes déja présentes, il s'est découragé devant la difficulté.  
+		Bilan annuel faible.
+		</message12>
+		<message12>
+		Les résultats ont  peu évolué ce semestre. # s'est contenté de faire les activités sans chercher à se surpasser. Bilan annuel très moyen.
+		</message12>
+		<message12>
+		Les résultats ont  peu évolué ce semestre. Avec peu de motivation, # n'a pas chercher à réaliser les activités de façon rigoureuse.
+		Bilan annuel  moyen.
+		</message12>
+	</choix12>
+	<choix13>
+		<message13>
+		Les résultats déjà très moyens au second semestre s'effondrent . 
+		# n'a pas su  réagir et trouver la motivation nécessaire pour rebondir. Bilan annuel faible.
+		</message13>
+		<message13>
+		# s'est plutôt bien investi dans les activités ce semestre mais son manque de connaissances de base a fragilisé ses résultats.
+		Bilan annuel moyen.
+		</message13>
+		<message13>
+		C'est décevant ce semestre. # manque d'organisation notamment à cause d'un classeur très incomplet et brouillon.
+		Bilan annuel très moyen.
+		</message13>
+		<message13>
+		# s'est investi ce semestre mais pas suffisamment et ses résultats sont fragilisés par manque de connaissances de base. 
+		Bilan annuel moyen.
+		</message13>
+		<message13>
+		C'est  en baisse ce semestre. 
+		# s'est découragé par manque de motivation. Il a reculé devant la difficulté en perdant confiance en lui. Bilan annuel faible.
+		</message13>
+		<message13>
+		# s'est plutôt bien investi dans les activités ce semestre. Mais les notions et les méthodes d'approche d'un système technique restent approximatives. Bilan annuel correct cependant.
+		</message13>
+		<message13>
+		Les résultats chutent  ce semestre. # a fourni un travail trop superficiel cette année par manque d'investissement dans les activités.
+		Il a pourtant les moyens de faire mieux ce qui lui vaut un bilan annuel très moyen.
+		</message13>
+		<message13>
+		La moyenne a baissé fortement ce semestre. # n'a pas semblé très intéressé par les activités proposées cette année ce qui explique son manque de motivation.
+		Il obtient un bilan très mitigé.
+		</message13>
+		<message13>
+		# doit réagir vite. La moyenne a baissé fortement ce semestre. Trop de dispersion et de bavardages n'ont fait qu'aggraver la qualité de  son travail déjà très superficiel.
+		Bilan annuel faible.
+		</message13>
+		<message13>
+		Les résultats déjà très moyens au second semestre s'effondrent . # fournit un travail trop superficiel qu'il doit impérativement approfondir.
+		Il doit également revoir sa méthode de travail et mieux s'organiser.  Bilan annuel faible.
+		</message13>
+		<message13>
+		Les résultats pourtant convenables au premier semestre chutent fortement .
+		# n'a pas su réagir et trouver la motivation nécessaire pour rebondir. Bilan annuel mitigé.
+		</message13>
+	</choix13>
+	<choix14>
+		<message14>
+		C'est  en baisse ce semestre. 
+		En plus d'être en difficulté par manque de connaissances de bases, # baisse vite les bras dès qu'il faut se confronter à un problème.
+		Bilan annuel très moyen.
+		</message14>
+		<message14>
+		# n'aura pas fait le maximum cette année pour combler ses difficultés. Les moments de concentration n'étaient pas toujours au rendez-vous.
+		Il aurait du s'investir davantage dans les activités pour exploiter son potentiel.
+		</message14>
+		<message14>
+		Malgré ses difficultés cette année, # n'a cessé de chercher à progresser en s'impliquant dans les activités et ceci avec une attitude très positive en classe.
+		Bilan annuel très positif.
+		</message14>
+		<message14>
+		L'ensemble des résultats est décevant cette année. # trop passif ne s'est pas assez investi dans les activités malgré 
+		certaines facilités qui lui auraient permis de faire face à un bilan annuel très mitigé.
+		</message14>
+		<message14>
+		C'est  en baisse ce semestre. En plus d'être en difficulté par manque de connaissances de bases, # manque de dynamisme 
+		et ne s'investit pas suffisamment  dans les activités. Bilan annuel très moyen.
+		</message14>
+		<message14>
+		C'est en baisse ce semestre. 
+		 # doit travailler avec plus de régularité et de dynamisme. Il faut éviter de baisser les bras devant la difficulté 
+		 et s'investir davantage là où se trouve le problème. Bilan annuel  moyen.
+		</message14>
+	</choix14>
+	<choix15>
+		<message15>
+		C'est un peu mieux ce semestre mais #, compte tenu de ses lacunes, se décourage vite devant la difficulté . 
+		Bilan annuel faible.
+		</message15>
+		<message15>
+		Les résultats ont un peu augmenté mais # n'a pas montré de manière générale beaucoup d'intérêt dans la dicipline cette année. 
+		Bilan annuel faible.
+		</message15>
+		<message15>
+		C'est mieux ce semestre. Malgré les difficultés, # a essayé de progresser en s'investissant comme il le pouvait dans les activités.
+		Bilan annuel positif.
+		</message15>
+	</choix15>  
+	<choix16>
+		<message16>
+		C'est sensiblement la même chose. # a manqué de  dynamisme et de motivations de manière générale.
+		Le bilan annuel reste faible.
+		</message16>
+		<message16>
+		Malgré une attitude positive en classe, # a rencontré des difficultés surtout lors du passage à l'écrit.
+		Il aura tout de même chercher à progresser. Bilan annuel positif.
+		</message16>
+		<message16>
+		# est une élève intelligente, ses résultats moyens dans l’ensemble ne sont pas le reflet de son potentiel, hélas !
+		Bilan annuel faible.
+		</message16>
+	</choix16>
+	<choix17>
+		<message17>
+		Bilan très faible. # n'a pas fait grand chose cette année. 
+		Ce n'est pas faute de lui avoir dit pourtant, mais # très passive n'a pas trouvé la motivation nécessaire.
+		</message17>
+		<message17>
+		Bilan extrêmement fragile. # n'a pas réagi à temps et les lacunes se sont accumulées au fil de l'année. 
+		Espérons qu'il trouvera la motivation nécessaire pour la suite.
+		</message17>
+		<message17>
+		C'est très inquiétant. Ses résultats déjà faibles n'ont fait qu'empirer . 
+		# n'a pas trouvé la motivation nécessaire pour s'investir durablement dans les activités.
+		</message17>
+		<message17>
+		Bilan faible. Pourtant  # a les moyens intellectuels de résussir mais il n'a pas voulu les mettre en oeuvre cette année.
+		C'est bien dommage.
+		</message17>
+		<message17>
+		Bilan faible. Pourtant # aura montré de l'intérêt et de la motivation dans les activités mais les difficultés rencontrées ont été conséquentes cette année.
+		Il ne doit pas pour autant perdre confiance en lui et poursuivre ses efforts l'an prochain.
+		</message17>
+	</choix17>
+	<choix18>
+		<message18>
+		C'est beaucoup mieux ce semestre. # n'a cessé de progresser cette année en faisant les efforts demandés.
+		Bilan globalement très satisfaisant.
+		</message18>
+		<message18>
+		 # s'est épanoui dans les activités ce semestre.  Après un début d'année discret, il termine l'année remarquablement . 
+		 Très bon bilan .
+		</message18>
+		<message18>
+		Après un début d'année très moyen qu'il termine brillamment, # s'est investi progressivement avec sérieux et application .
+		Bilan globalement très satisfaisant.
+		</message18>
+		<message18>
+		Quelle remontée ! # se sera globalement très bien investi dans les activités cette année et ceci de manière sérieuse. Je le félicite.
+		</message18>
+	</choix18>
+	<choix19>
+		<message19>
+		C'est en grande progression. # a fait des efforts et ses résultats en sont la preuve.
+		Bilan annuel globalement satisfaisant.
+		</message19>
+		<message19>
+		C'est une progression significative pour cette dernière période. # s'est investi de manière positive tout au long de l'année. 
+		Bilan annuel satisfaisant.
+		</message19>
+		<message19>
+		# a augmenté sa moyenne de manière significative. Par sa participation active et son sérieux, Il obtient un bilan annuel très honorable.
+		</message19>
+		<message19>
+		C'est en grande progression. # a fait des efforts et ses résultats en sont la preuve mais attention aux bavardages qui rendent fragile ses apprentissages.
+		</message19>
+	</choix19>
+	<choix20>
+		<message20>
+		Quelle remontée ! # a pris très au sérieux son travail ce semestre. Bilan annuel très positif !
+		</message20>
+		<message20>
+		Ses résultats ont progressé de manière significative, malgré ses difficultés . 
+		Sa motivation et son attitude profitable lui auront servi toute cette année. # obtient un bilan globalement positif.
+		</message20>
+		<message20>
+		C'est bien mieux. # a écouté les conseils du second semestre en montrant qu'il était possible de progresser grâce à une attitude positive. 
+		Le bilan annuel reste toutefois très moyen.
+		</message20>
+		<message20>
+		Les résultats ont bien augmenté ce semestre. # a produit des efforts qui lui ont été profitables.  
+		Bilan annuel très moyen cependant.
+		</message20>
+		<message20>
+		C'est mieux! Les résultats ont progressé de manière significative ce semestre mais # manque globalement de dynamisme et baisse souvent les bras devant la difficulté. Bilan annuel faible.
+		</message20>
+		<message20>
+		Les résultats ont bien augmenté ce semestre. # a produit des efforts qui lui ont été profitables mais le bilan annuel reste faible. Il faudra plus de dynamisme et d'investissement dans les activités.
+		</message20>
+	</choix20>
+	<choix21>
+		<message21>
+		C'est mieux ce semestre mais en plus de ses difficultés, # ne s'est pas montré globalement très persistante devant les problèmes à résoudre.
+		Bilan annuel faible.
+		</message21>
+		<message21>
+		Les résultats ont augmenté de façon significative cette période. C'est bien, mais # n'aura pas montré cette année beaucoup de motivation et de courage 
+		face à la difficulté. Bilan annuel faible.
+		</message21>
+		<message21>
+		C'est bien mieux ce semestre. # de par son attitude positive n'a pas hésité à persister devant la difficulté. 
+		Même si les résultats ont montré leurs limites, le bilan annuel reste positif.
+		</message21>
+		<message21>
+		C'est mieux! Les résultats ont progressé de manière significative ce semestre mais # manque globalement de dynamisme et n'approfondit pas son travail. 
+		Bilan annuel mitigé.
+		</message21>
+	</choix21>
+	<choix10>
+		<message10>
+		Globalement, # a fournit un travail sérieux cette année tant sur le plan pratique que théorique.
+		</message10>
+		<message10>
+		Beaucoup de dynamisme et de sérieux dans les activités cette année ont permis à # d'obtenir un bilan annuel satisfaisant.
+		</message10>
+		<message10>
+		C'est toujours un bon semestre . # s'est bien investie dans les activités proposées.
+		Bon bilan annuel .
+		</message10>
+		<message10>
+		C'est  un bon ensemble. #  s'est investie régulièrement et avec sérieux dans les activités proposées. 
+		Bon bilan annuel .
+		</message10>
+		<message10>
+		Malgré une petite baisse ce semestre, # obtient un bilan annuel satisfaisant grâce à son attitude 
+		sérieuse et le dynamique.
+		</message10>
+	</choix10>
+</xml>
